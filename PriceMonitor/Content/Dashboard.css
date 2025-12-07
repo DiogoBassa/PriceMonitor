@@ -1,0 +1,254 @@
+﻿/* ===== LAYOUT GERAL ===== */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #1e1f24; /* cinza escuro */
+    color: #e0e0e0;
+}
+
+    body > .container-fluid {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+.container-fluid > .row {
+    min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    background-color: #181a1f !important;
+    min-height: 100vh;
+    border-right: 1px solid #2a2d33;
+    padding-top: 20px;
+}
+
+    .sidebar .nav-link {
+        color: #c0c2c5 !important;
+        margin: 6px 0;
+        font-size: 0.95rem;
+        padding: 10px 15px;
+        transition: all 0.2s ease-in-out;
+    }
+
+        .sidebar .nav-link.active,
+        .sidebar .nav-link:hover {
+            color: #fff !important;
+            background-color: #2d333c;
+            border-radius: 8px;
+        }
+
+/* ===== PODIUM ===== */
+.podium-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.podium-card {
+    width: 220px;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    position: relative;
+}
+
+.podium-rank {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.6);
+    padding: 6px 16px;
+    border-radius: 25px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.podium-1 {
+    height: 240px;
+    background: linear-gradient(180deg, #2c8c4b, #1f5f33);
+}
+
+.podium-2 {
+    height: 200px;
+    background: linear-gradient(180deg, #1f7586, #0f4c56);
+}
+
+.podium-3 {
+    height: 180px;
+    background: linear-gradient(180deg, #c48b1f, #8a6215);
+}
+
+.podium-card .card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+/* ===== CARDS ADICIONAIS ===== */
+.card {
+    background-color: #25282d;
+    color: #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border: none;
+}
+
+    .card h3, .card h4 {
+        margin-bottom: 8px;
+    }
+
+    .card p {
+        margin: 0;
+        font-size: 0.9rem;
+    }
+
+/* ===== DATATABLES DARK COMPLETO ===== */
+
+/* Tabela base */
+table.dataTable,
+.table {
+    background-color: #1f2126;
+    color: #e0e0e0;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+    /* Cabeçalho */
+    table.dataTable thead th,
+    .table thead th {
+        background-color: #2b2f36;
+        color: #fff;
+        border-bottom: 2px solid #3b3f45;
+        padding: 12px !important;
+    }
+
+    /* Linhas da tabela */
+    table.dataTable tbody tr,
+    .table tbody tr {
+        background-color: #1f2126 !important;
+        color: #e0e0e0 !important;
+    }
+
+        /* Linhas pares (striped) */
+        table.dataTable tbody tr:nth-child(even),
+        .table-striped > tbody > tr:nth-of-type(even) {
+            background-color: #23262b !important;
+        }
+
+        /* Hover das linhas */
+        table.dataTable tbody tr:hover,
+        .table-hover tbody tr:hover {
+            background-color: #2d333c !important;
+            color: #fff !important;
+        }
+
+    /* Células */
+    table.dataTable tbody td,
+    .table tbody td {
+        border-color: #2e3238 !important;
+        padding: 10px;
+    }
+
+/* ===== PAGINAÇÃO ===== */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    background: #2b2f36;
+    color: #cdd2d8 !important;
+    border: 1px solid #3b3f45;
+    border-radius: 6px;
+    margin: 2px;
+    transition: none; /* remove animação de hover */
+    cursor: default;
+}
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+        background: #0d6efd !important;
+        color: white !important;
+        border-color: #0a58ca !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+        background: #2b2f36 !important; /* mantém a mesma cor */
+        color: #cdd2d8 !important; /* mantém a mesma cor */
+        cursor: default !important;
+    }
+
+/* ===== REMOVER SEARCH E LENGTH MENU ===== */
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_length {
+    display: none !important;
+}
+
+/* ===== INFO ===== */
+.dataTables_wrapper .dataTables_info {
+    color: #a0a4ab;
+    padding-top: 6px;
+    font-size: 0.9rem;
+}
+
+
+/* Busca */
+.dataTables_wrapper .dataTables_filter input {
+    background: #2b2f36;
+    color: #e0e0e0;
+    border: 1px solid #3b3f45;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+.dataTables_wrapper .dataTables_filter label {
+    color: #cfd2d6;
+}
+
+/* Show entries */
+.dataTables_wrapper .dataTables_length select {
+    background: #2b2f36;
+    color: #e0e0e0;
+    border: 1px solid #3b3f45;
+    border-radius: 5px;
+    padding: 4px 6px;
+}
+
+/* Info */
+.dataTables_wrapper .dataTables_info {
+    color: #a0a4ab;
+}
+
+/* ===== BOTÕES ===== */
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    color: #fff;
+    transition: all 0.2s;
+}
+
+    .btn-primary:hover {
+        background-color: #0b5ed7;
+    }
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+    color: #fff;
+}
+
+    .btn-success:hover {
+        background-color: #218838;
+    }
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #181a1f;
+    color: #a0a4ab;
+    border-top: 1px solid #2a2d33;
+    padding: 12px 0;
+    font-size: 0.85rem;
+}

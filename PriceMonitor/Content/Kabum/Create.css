@@ -1,0 +1,119 @@
+﻿/* === GENERAL LAYOUT === */
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #1e1f24;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+    width: 220px;
+    background-color: #181a1f;
+    min-height: 100vh;
+    border-right: 1px solid #2a2d33;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+    .sidebar .nav-link {
+        color: #c0c2c5 !important;
+        margin: 6px 0;
+        font-size: 0.95rem;
+        padding: 10px 15px;
+    }
+
+        .sidebar .nav-link.active,
+        .sidebar .nav-link:hover {
+            color: #fff !important;
+            background-color: #2d333c;
+            border-radius: 8px;
+        }
+
+/* === MAIN CONTENT === */
+main {
+    margin-left: 220px; /* Sidebar width */
+    flex: 1;
+    padding: 40px 30px;
+}
+
+/* === CARD STYLING === */
+.card.bg-dark {
+    background-color: #25282d !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #3b3f45;
+    border-radius: 12px;
+}
+
+/* Card header */
+.card-header {
+    background-color: #2b2f36;
+    color: #fff;
+    font-weight: 600;
+    border-bottom: 1px solid #3b3f45;
+}
+
+/* === FORM ELEMENTS === */
+.form-label {
+    color: #e0e0e0;
+}
+
+.form-control {
+    background-color: #1f2126;
+    color: #e0e0e0;
+    border: 1px solid #3b3f45;
+    border-radius: 6px;
+}
+
+    .form-control:focus {
+        background-color: #1f2126;
+        color: #fff;
+        border-color: #0d6efd;
+        box-shadow: none;
+    }
+
+/* === CHECKBOXES === */
+.form-check-input {
+    background-color: #2b2f36;
+    border-color: #3b3f45;
+}
+
+    .form-check-input:checked {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+    }
+
+.form-check-label {
+    color: #e0e0e0;
+}
+
+/* === BUTTONS === */
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+    .btn-primary:hover {
+        background-color: #0b5ed7;
+        border-color: #0b5ed7;
+    }
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+    .btn-secondary:hover {
+        background-color: #5c636a;
+        border-color: #565e64;
+    }
+
+/* === RESPONSIVE CHECKBOX ROW === */
+@media (max-width: 767px) {
+    .row.mb-3 > .col-md-6 {
+        margin-bottom: 10px;
+    }
+}

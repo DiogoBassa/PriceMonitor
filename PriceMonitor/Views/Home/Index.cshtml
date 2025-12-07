@@ -1,33 +1,85 @@
 ﻿@{
-    ViewBag.Title = "Home Page";
+    ViewBag.Title = "PriceMonitor - Dashboard";
 }
 
-<main>
-    <section class="row" aria-labelledby="aspnetTitle">
-        <h1 id="title">ASP.NET</h1>
-        <p class="lead">ASP.NET is a free web framework for building great Web sites and Web applications using HTML, CSS and JavaScript.</p>
-        <p><a href="https://asp.net" class="btn btn-primary btn-md">Learn more &raquo;</a></p>
-    </section>
-
+<div class="container-fluid">
     <div class="row">
-        <section class="col-md-4" aria-labelledby="gettingStartedTitle">
-            <h2 id="gettingStartedTitle">Getting started</h2>
-            <p>
-                ASP.NET MVC gives you a powerful, patterns-based way to build dynamic websites that
-                enables a clean separation of concerns and gives you full control over markup
-                for enjoyable, agile development.
-            </p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301865">Learn more &raquo;</a></p>
-        </section>
-        <section class="col-md-4" aria-labelledby="librariesTitle">
-            <h2 id="librariesTitle">Get more libraries</h2>
-            <p>NuGet is a free Visual Studio extension that makes it easy to add, remove, and update libraries and tools in Visual Studio projects.</p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301866">Learn more &raquo;</a></p>
-        </section>
-        <section class="col-md-4" aria-labelledby="hostingTitle">
-            <h2 id="hostingTitle">Web Hosting</h2>
-            <p>You can easily find a web hosting company that offers the right mix of features and price for your applications.</p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301867">Learn more &raquo;</a></p>
-        </section>
+        <main class="col-md-10 ms-sm-auto px-md-4">
+            <h1 class="mt-4 mb-5">PriceMonitor Dashboard</h1>
+
+            <div class="podium-row">
+                <div class="podium-card podium-2">
+                    <div class="podium-rank">2º</div>
+                    <div class="card-body">
+                        <h4>Produto Top 2</h4>
+                        <p>R$ 1.200,00 → R$ 950,00</p>
+                        <p>Frequency -> Monthly</p>
+                    </div>
+                </div>
+
+                <div class="podium-card podium-1">
+                    <div class="podium-rank">1º</div>
+                    <div class="card-body">
+                        <h3>Produto Top 1</h3>
+                        <p>R$ 1.200,00 → R$ 950,00</p>
+                        <p>Frequency -> Monthly</p>
+                    </div>
+                </div>
+
+                <div class="podium-card podium-3">
+                    <div class="podium-rank">3º</div>
+                    <div class="card-body">
+                        <h4>Produto Top 3</h4>
+                        <p>R$ 1.200,00 → R$ 950,00</p>
+                        <p>Frequency -> Monthly</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <h2>Últimos Produtos Inseridos</h2>
+            <table class="table table-striped" id="recentProductsTable">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Preço Min</th>
+                        <th>Preço Max</th>
+                        <th>URL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PS5</td>
+                        <td>R$ 4.400,00</td>
+                        <td>R$ 4.800,00</td>
+                        <td><a href="https://www.kabum.com.br/produto/12345" target="_blank">Link</a></td>
+                    </tr>
+                    <tr>
+                        <td>RTX 4090</td>
+                        <td>R$ 15.000,00</td>
+                        <td>R$ 16.500,00</td>
+                        <td><a href="#">Link</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
     </div>
-</main>
+</div>
+
+@section scripts {
+    <script>
+        $(document).ready(function () {
+            $('#recentProductsTable').DataTable({
+                dom: 't<"bottom"ip>', 
+                paging: true,         
+                info: true             
+            });
+        });
+    </script>
+}
+
+
+
+@section styles {
+    <link rel="stylesheet" href="~/Content/Dashboard.css" />
+}
