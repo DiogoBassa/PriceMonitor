@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="../../../Desktop/PriceMonitor/PriceMonitor/PriceMonitor/PriceMonitor.csproj" />
+  <Project Path="../../../Desktop/PriceMonitor/PriceMonitor/PriceMonitor/PriceMonitor.csproj" Id="267a9bf5-2505-4796-a9df-b522fe8de273" />
+  <Project Path="PriceMonitor.Console/PriceMonitor.Console.csproj" Id="39addbbe-dac3-48de-9bf0-3c20d24b3b13" />
 </Solution>
